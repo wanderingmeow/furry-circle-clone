@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2e3d2" />
+      <stop offset="1" stop-color="#e6cfb8" />
+    </linearGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff7e6" />
+      <stop offset="1" stop-color="#f6dfc2" />
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#fffdf8" />
+      <stop offset="1" stop-color="#e7dfd3" />
+    </linearGradient>
+    <linearGradient id="fan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf1dc" />
+      <stop offset="1" stop-color="#e9d5b4" />
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="7" result="noise" />
+      <feColorMatrix in="noise" type="saturate" values="0" />
+      <feComponentTransfer><feFuncA type="linear" slope="0.09" /></feComponentTransfer>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" />
+    </filter>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
+      <stop offset="60%" stop-color="#2d1c12" stop-opacity="0" />
+      <stop offset="100%" stop-color="#2d1c12" stop-opacity="0.28" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#wall)" />
+  <rect x="0" y="0" width="800" height="600" fill="url(#vignette)" />
+
+  <!-- window -->
+  <rect x="556" y="58" width="198" height="286" rx="6" fill="url(#window)" />
+  <rect x="556" y="58" width="198" height="286" rx="6" fill="none" stroke="#c8ab8c" stroke-width="8" />
+  <path d="M655 58 V344 M556 190 H754" stroke="#c8ab8c" stroke-width="7" />
+  <path d="M556 344 L430 560 H610 L754 344 Z" fill="#fff4dd" opacity="0.32" filter="url(#soft)" />
+
+  <!-- shelf -->
+  <rect x="56" y="210" width="300" height="12" rx="5" fill="#c9a988" />
+  <rect x="70" y="160" width="18" height="50" rx="3" fill="#a9785a" />
+  <rect x="92" y="146" width="22" height="64" rx="3" fill="#7f8f7d" />
+  <rect x="118" y="170" width="14" height="40" rx="3" fill="#d4a46f" />
+  <rect x="138" y="152" width="26" height="58" rx="3" fill="#9c6a55" />
+  <rect x="171" y="176" width="16" height="34" rx="3" fill="#c9b089" />
+  <circle cx="250" cy="186" r="22" fill="#e7d3b7" />
+  <path d="M238 174 Q250 156 262 174 Q270 196 250 206 Q230 196 238 174 Z" fill="#7e927e" />
+  <path d="M250 204 V222" stroke="#7e927e" stroke-width="4" />
+  <rect x="296" y="168" width="34" height="42" rx="6" fill="#e8d9c3" opacity="0.9" />
+
+  <!-- desk -->
+  <rect x="0" y="470" width="800" height="130" fill="#c79f7a" />
+  <rect x="0" y="470" width="800" height="10" fill="#dbb995" />
+  <path d="M0 500 H800 M0 552 H800" stroke="#b78c67" stroke-width="2" opacity="0.5" />
+
+  <!-- papers / sketchbook -->
+  <g transform="rotate(-8 160 452)">
+    <rect x="88" y="398" width="152" height="84" rx="5" fill="#f8f0e1" />
+    <path d="M110 422 H210 M110 440 H196 M110 458 H180" stroke="#b5a48e" stroke-width="3" stroke-linecap="round" />
+    <path d="M150 410 Q178 430 150 464" fill="none" stroke="#c96a47" stroke-width="3" />
+  </g>
+
+  <!-- small jars -->
+  <rect x="628" y="426" width="42" height="50" rx="9" fill="#d9c2a5" opacity="0.9" />
+  <rect x="632" y="416" width="34" height="14" rx="5" fill="#a67d5c" />
+  <rect x="690" y="436" width="30" height="40" rx="7" fill="#c6d2c2" opacity="0.9" />
+
+  <!-- fursuit head -->
+  <g transform="translate(292 142)">
+    <!-- ears -->
+    <path d="M28 112 L48 -4 L130 76 Z" fill="#f1eade" />
+    <path d="M48 20 L58 78 L112 80 Z" fill="#d9d2c6" opacity="0.8" />
+    <path d="M300 112 L280 -4 L198 76 Z" fill="#f1eade" />
+    <path d="M280 20 L270 78 L216 80 Z" fill="#d9d2c6" opacity="0.8" />
+    <path d="M52 88 L62 34 L104 74 Z" fill="#d8a49c" opacity="0.55" />
+    <path d="M276 88 L266 34 L224 74 Z" fill="#d8a49c" opacity="0.55" />
+
+    <!-- head -->
+    <ellipse cx="164" cy="164" rx="138" ry="122" fill="url(#fur)" />
+    <path d="M32 142 L4 160 L30 176 L6 202 L42 210 L30 242 L72 226 L68 262 L106 236" fill="url(#fur)" />
+    <path d="M296 142 L324 160 L298 176 L322 202 L286 210 L298 242 L256 226 L260 262 L222 236" fill="url(#fur)" />
+    <path d="M124 36 L112 8 L146 30 L158 0 L178 28 L198 6 L196 40" fill="url(#fur)" />
+
+    <!-- grey markings -->
+    <path d="M30 128 Q62 96 92 128 L84 196 Q56 214 30 190 Z" fill="#bdb5a9" opacity="0.55" />
+    <path d="M298 128 Q266 96 236 128 L244 196 Q272 214 298 190 Z" fill="#bdb5a9" opacity="0.55" />
+    <path d="M120 96 Q164 70 208 96 Q188 118 164 116 Q140 118 120 96 Z" fill="#c8c0b4" opacity="0.45" />
+
+    <!-- eyes -->
+    <ellipse cx="106" cy="150" rx="34" ry="30" fill="#2e2a2b" />
+    <ellipse cx="222" cy="150" rx="34" ry="30" fill="#2e2a2b" />
+    <ellipse cx="108" cy="152" rx="24" ry="21" fill="#8fb2d4" />
+    <ellipse cx="220" cy="152" rx="24" ry="21" fill="#8fb2d4" />
+    <ellipse cx="110" cy="154" rx="12" ry="14" fill="#27323f" />
+    <ellipse cx="218" cy="154" rx="12" ry="14" fill="#27323f" />
+    <circle cx="100" cy="142" r="7" fill="#fffdf8" />
+    <circle cx="210" cy="142" r="7" fill="#fffdf8" />
+    <circle cx="119" cy="162" r="3" fill="#fffdf8" opacity="0.8" />
+    <circle cx="229" cy="162" r="3" fill="#fffdf8" opacity="0.8" />
+    <path d="M74 122 Q104 108 138 120" stroke="#b3a99d" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.7" />
+    <path d="M254 122 Q224 108 190 120" stroke="#b3a99d" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.7" />
+
+    <!-- muzzle -->
+    <ellipse cx="164" cy="214" rx="82" ry="58" fill="#fffdf8" />
+    <path d="M134 200 Q164 186 194 200 Q182 228 164 232 Q146 228 134 200 Z" fill="#403734" />
+    <path d="M164 230 V240" stroke="#403734" stroke-width="4" stroke-linecap="round" />
+    <path d="M132 240 Q164 274 196 240 Q164 258 132 240 Z" fill="#403734" />
+    <path d="M144 246 Q164 264 184 246 Q164 254 144 246 Z" fill="#df8f8b" />
+    <path d="M120 232 Q110 218 100 228 M208 232 Q218 218 228 228" stroke="#b3a99d" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6" />
+
+    <!-- cheek fluff & markings -->
+    <circle cx="84" cy="196" r="17" fill="#d8a49c" opacity="0.22" />
+    <circle cx="244" cy="196" r="17" fill="#d8a49c" opacity="0.22" />
+    <path d="M74 190 L54 202 M74 208 L52 216 M254 190 L274 202 M254 208 L276 216" stroke="#e2dacd" stroke-width="4" stroke-linecap="round" />
+
+    <!-- fur fluff overlay -->
+    <path d="M100 266 Q120 282 140 268 Q164 288 188 268 Q210 282 228 266" stroke="#e7dfd3" stroke-width="6" fill="none" stroke-linecap="round" />
+  </g>
+
+  <!-- folding fan -->
+  <g transform="rotate(-6 334 470)">
+    <path d="M334 470 L176 404 A180 180 0 0 1 492 404 Z" fill="url(#fan)" stroke="#c9ab83" stroke-width="3" />
+    <path d="M334 470 L202 420 M334 470 L240 394 M334 470 L292 378 M334 470 L334 372 M334 470 L376 378 M334 470 L428 394 M334 470 L466 420" stroke="#b9976d" stroke-width="2" opacity="0.7" />
+    <path d="M334 470 L176 404 M334 470 L492 404" stroke="#a98257" stroke-width="5" />
+    <g fill="#4a3b34" font-family="'Songti SC', 'STSong', serif" opacity="0.85">
+      <path d="M250 400 Q280 378 300 412 Q280 430 256 418 Z" opacity="0.5" />
+      <path d="M300 372 Q320 360 332 392 Q318 402 302 390 Z" opacity="0.35" />
+      <path d="M356 380 Q384 368 396 398 Q378 414 356 400 Z" opacity="0.45" />
+      <path d="M382 416 Q404 406 416 428 Q400 442 384 430 Z" opacity="0.3" />
+      <path d="M282 432 Q310 422 324 448 Q304 462 284 446 Z" opacity="0.25" />
+    </g>
+    <circle cx="334" cy="472" r="8" fill="#a98257" />
+    <path d="M334 480 Q328 506 334 536" stroke="#8f6d48" stroke-width="5" fill="none" stroke-linecap="round" />
+  </g>
+
+  <!-- tiny badge watermark -->
+  <g transform="translate(690 552)" opacity="0.7">
+    <rect x="-46" y="-14" width="92" height="28" rx="14" fill="#3b2e26" opacity="0.35" />
+    <text x="0" y="5" text-anchor="middle" font-family="'Avenir Next', sans-serif" font-size="11" letter-spacing="2" fill="#fff8ee">FURRY CIRCLE</text>
+  </g>
+
+  <rect width="800" height="600" filter="url(#grain)" opacity="0.5" />
+</svg>

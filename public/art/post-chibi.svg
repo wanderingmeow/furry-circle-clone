@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3ecfc" />
+      <stop offset="1" stop-color="#ddd2f2" />
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#fffdfa" />
+      <stop offset="1" stop-color="#e9e2d9" />
+    </linearGradient>
+    <linearGradient id="hoodie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8d8c8" />
+      <stop offset="1" stop-color="#8fbcab" />
+    </linearGradient>
+    <linearGradient id="donut" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c9b1" />
+      <stop offset="1" stop-color="#eaa68c" />
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16" />
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="4" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer><feFuncA type="linear" slope="0.07" /></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)" />
+
+  <!-- soft blobs -->
+  <circle cx="140" cy="130" r="190" fill="#fbf7ff" opacity="0.5" />
+  <circle cx="690" cy="660" r="230" fill="#cdbdec" opacity="0.35" />
+  <ellipse cx="400" cy="700" rx="300" ry="60" fill="#8b7ab8" opacity="0.15" filter="url(#shadow)" />
+
+  <!-- clouds -->
+  <g fill="#fff" opacity="0.65">
+    <path d="M70 250 Q100 212 142 238 Q178 216 202 250 Q230 254 224 282 H58 Q44 268 70 250 Z" />
+    <path d="M590 180 Q616 148 652 168 Q680 150 700 178 Q726 184 718 206 H578 Q568 196 590 180 Z" />
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#fffdf8">
+    <path d="M160 400 l7 20 20 7 -20 7 -7 20 -7 -20 -20 -7 20 -7 Z" opacity="0.95" />
+    <path d="M650 320 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5 Z" opacity="0.9" />
+    <path d="M690 500 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4 Z" opacity="0.7" />
+    <path d="M120 560 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4 Z" opacity="0.6" />
+    <circle cx="230" cy="180" r="5" opacity="0.7" />
+    <circle cx="590" cy="560" r="6" opacity="0.6" />
+    <circle cx="720" cy="240" r="4" opacity="0.7" />
+  </g>
+
+  <!-- character -->
+  <g transform="translate(400 448)">
+    <!-- body -->
+    <path d="M-150 172 Q-160 60 -78 30 Q0 4 78 30 Q160 60 150 172 Z" fill="url(#hoodie)" />
+    <path d="M-52 36 Q0 70 52 36 Q34 86 0 86 Q-34 86 -52 36 Z" fill="#a6cbb9" />
+    <path d="M-52 36 Q0 70 52 36" fill="none" stroke="#79a693" stroke-width="6" stroke-linecap="round" />
+    <path d="M-64 120 Q-96 150 -108 194 M64 120 Q96 150 108 194" stroke="#7fae9b" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.55" />
+
+    <!-- tail peeking -->
+    <path d="M132 168 Q214 176 214 116 Q214 74 178 78 Q206 118 148 126 Z" fill="#f5efe7" stroke="#d9d0c5" stroke-width="4" />
+
+    <!-- ears -->
+    <path d="M-176 -156 L-150 -336 L-34 -224 Z" fill="#f5efe7" stroke="#cfc6ba" stroke-width="5" stroke-linejoin="round" />
+    <path d="M176 -156 L150 -336 L34 -224 Z" fill="#f5efe7" stroke="#cfc6ba" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-150 -190 L-140 -288 L-78 -224 Z" fill="#c9b8d8" />
+    <path d="M150 -190 L140 -288 L78 -224 Z" fill="#c9b8d8" />
+    <path d="M-176 -156 L-196 -206 L-148 -188 Z" fill="#3f3a3c" />
+    <path d="M176 -156 L196 -206 L148 -188 Z" fill="#3f3a3c" />
+
+    <!-- head -->
+    <ellipse cx="0" cy="-96" rx="196" ry="176" fill="url(#fur)" stroke="#d6cec2" stroke-width="5" />
+    <path d="M-196 -110 L-224 -74 L-190 -70 L-214 -30 L-172 -34 L-180 6 L-142 -14" fill="url(#fur)" stroke="#d6cec2" stroke-width="4" stroke-linejoin="round" />
+    <path d="M196 -110 L224 -74 L190 -70 L214 -30 L172 -34 L180 6 L142 -14" fill="url(#fur)" stroke="#d6cec2" stroke-width="4" stroke-linejoin="round" />
+    <path d="M-58 -258 L-42 -296 L-22 -260 L0 -304 L22 -260 L42 -296 L58 -258" fill="url(#fur)" stroke="#d6cec2" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- dark patches -->
+    <path d="M-196 -112 Q-176 -190 -110 -192 Q-130 -150 -124 -112 Z" fill="#4a4446" opacity="0.92" />
+    <path d="M196 -112 Q176 -190 110 -192 Q130 -150 124 -112 Z" fill="#4a4446" opacity="0.92" />
+    <path d="M-140 -40 Q-118 -10 -124 40 Q-162 32 -180 2 Q-172 -28 -140 -40 Z" fill="#b9b0a5" opacity="0.5" />
+    <path d="M140 -40 Q118 -10 124 40 Q162 32 180 2 Q172 -28 140 -40 Z" fill="#b9b0a5" opacity="0.5" />
+
+    <!-- star marking -->
+    <path d="M0 -212 L14 -176 L54 -172 L22 -148 L32 -110 L0 -132 L-32 -110 L-22 -148 L-54 -172 L-14 -176 Z" fill="#8b7ab8" opacity="0.9" />
+
+    <!-- eyes -->
+    <ellipse cx="-74" cy="-96" rx="42" ry="46" fill="#3a3030" />
+    <ellipse cx="74" cy="-96" rx="42" ry="46" fill="#3a3030" />
+    <ellipse cx="-72" cy="-92" rx="31" ry="35" fill="#d99a4e" />
+    <ellipse cx="76" cy="-92" rx="31" ry="35" fill="#d99a4e" />
+    <ellipse cx="-72" cy="-88" rx="15" ry="19" fill="#2b2320" />
+    <ellipse cx="76" cy="-88" rx="15" ry="19" fill="#2b2320" />
+    <circle cx="-82" cy="-104" r="9" fill="#fff" />
+    <circle cx="66" cy="-104" r="9" fill="#fff" />
+    <circle cx="-62" cy="-80" r="4" fill="#fff" opacity="0.85" />
+    <circle cx="86" cy="-80" r="4" fill="#fff" opacity="0.85" />
+    <path d="M-120 -136 Q-78 -156 -32 -138" stroke="#4a4446" stroke-width="7" fill="none" stroke-linecap="round" />
+    <path d="M120 -136 Q78 -156 32 -138" stroke="#4a4446" stroke-width="7" fill="none" stroke-linecap="round" />
+
+    <!-- muzzle -->
+    <ellipse cx="0" cy="-22" rx="86" ry="66" fill="#fffdf8" />
+    <path d="M-22 -44 Q0 -30 22 -44 Q14 -18 0 -12 Q-14 -18 -22 -44 Z" fill="#3f3633" />
+    <path d="M0 -16 V-4" stroke="#3f3633" stroke-width="5" stroke-linecap="round" />
+    <path d="M-52 8 Q0 60 52 8 Q26 30 0 30 Q-26 30 -52 8 Z" fill="#3f3633" />
+    <path d="M-32 16 Q0 44 32 16 Q0 30 -32 16 Z" fill="#e59b9b" />
+    <path d="M-58 10 L-50 24 L-42 8 Z" fill="#fffdf8" />
+    <path d="M58 10 L50 24 L42 8 Z" fill="#fffdf8" />
+
+    <!-- blush -->
+    <ellipse cx="-142" cy="-34" rx="24" ry="15" fill="#e8a9a2" opacity="0.5" />
+    <ellipse cx="142" cy="-34" rx="24" ry="15" fill="#e8a9a2" opacity="0.5" />
+
+    <!-- arms + donut -->
+    <path d="M-132 84 Q-190 120 -176 170 Q-156 198 -118 176 Q-102 142 -104 112 Z" fill="#9cc5b3" />
+    <path d="M132 84 Q190 120 176 170 Q156 198 118 176 Q102 142 104 112 Z" fill="#9cc5b3" />
+    <g transform="translate(0 138) rotate(-8)">
+      <circle cx="0" cy="0" r="66" fill="#f2cbb8" />
+      <circle cx="0" cy="0" r="66" fill="url(#donut)" opacity="0.85" />
+      <circle cx="0" cy="0" r="25" fill="#efe4f9" />
+      <path d="M-54 -26 Q-34 -54 0 -58 Q34 -54 54 -26" stroke="#f8e4d5" stroke-width="10" fill="none" stroke-linecap="round" />
+      <g fill="#8b7ab8">
+        <rect x="-40" y="-42" width="10" height="4" rx="2" transform="rotate(28 -35 -40)" />
+        <rect x="18" y="-50" width="10" height="4" rx="2" transform="rotate(-18 23 -48)" />
+        <rect x="-6" y="-62" width="10" height="4" rx="2" transform="rotate(8 -1 -60)" />
+        <rect x="32" y="-20" width="10" height="4" rx="2" transform="rotate(48 37 -18)" />
+        <rect x="-46" y="-8" width="10" height="4" rx="2" transform="rotate(-36 -41 -6)" />
+      </g>
+      <path d="M-52 18 Q-38 42 -8 48" stroke="#e6a98f" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.6" />
+    </g>
+  </g>
+
+  <!-- floor shadow -->
+  <ellipse cx="400" cy="706" rx="220" ry="26" fill="#6f5c9b" opacity="0.16" filter="url(#shadow)" />
+
+  <rect width="800" height="800" filter="url(#grain)" opacity="0.6" />
+</svg>
